@@ -8,11 +8,7 @@ spec:
 
   sourceRepos:
     # Replace '<your-username>' with your GitHub username or org name
-<<<<<<< HEAD
     - "https://github.com/zenpharma-med/gitops.git"
-=======
-    - "https://github.com/zenpharma/gitops.git"
->>>>>>> dbd42f9 (all files)
 
   destinations:
     - server: https://kubernetes.default.svc
